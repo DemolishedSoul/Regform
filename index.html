@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova 2026 | AI Hackathon Registration</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 30px;
+        }
+
+        .form-container {
+            width: 550px;
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 35px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+        }
+
+        .head {
+            text-align: center;
+            color: #2563eb;
+            font-size: 42px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #555;
+            font-size: 15px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .credentials {
+            display: block;
+            margin-top: 18px;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        .forms,
+        select,
+        textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        .forms:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 8px rgba(37, 99, 235, .3);
+        }
+
+        .events {
+            margin-top: 8px;
+        }
+
+        .events label {
+            display: block;
+            margin: 8px 0;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .events input {
+            margin-right: 8px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            margin-top: 30px;
+            padding: 14px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .btn-submit:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(37, 99, 235, .4);
+        }
+
+        hr {
+            margin: 25px 0;
+            border: none;
+            border-top: 1px solid #ddd;
+        }
+
+        @media(max-width:600px) {
+            .form-container {
+                width: 100%;
+                padding: 25px;
+            }
+
+            .head {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h1 class="head">TechNova 2026</h1>
+
+        <p class="subtitle">
+            National AI & Innovation Hackathon<br>
+            Department of Computer Science & Engineering
+        </p>
+
+        <form>
+
+            <label class="credentials">Full Name</label>
+            <input class="forms" type="text" placeholder="Enter your full name" required>
+
+            <label class="credentials">Email Address</label>
+            <input class="forms" type="email" placeholder="example@gmail.com" required>
+
+            <label class="credentials">Phone Number</label>
+            <input class="forms" type="tel" placeholder="+91 9876543210" maxlength="10" required>
+
+            <label class="credentials">College / University</label>
+            <input class="forms" type="text" placeholder="Enter your institution" required>
+
+            <hr>
+
+            <label class="credentials">Degree</label>
+            <select required>
+                <option selected disabled>Select Degree</option>
+                <option>B.E.</option>
+                <option>B.Tech</option>
+                <option>B.Sc.</option>
+                <option>M.E.</option>
+                <option>M.Tech</option>
+            </select>
+
+            <label class="credentials">Department</label>
+            <select required>
+                <option selected disabled>Select Department</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Artificial Intelligence & Data Science</option>
+                <option>Cyber Security</option>
+                <option>Electronics & Communication</option>
+            </select>
+
+            <label class="credentials">Year of Study</label>
+            <select required>
+                <option selected disabled>Select Year</option>
+                <option>I Year</option>
+                <option>II Year</option>
+                <option>III Year</option>
+                <option>IV Year</option>
+            </select>
+
+            <hr>
+
+            <label class="credentials">Technical Skills</label>
+
+            <div class="events">
+                <label><input type="checkbox">Python</label>
+                <label><input type="checkbox">Java</label>
+                <label><input type="checkbox">JavaScript</label>
+                <label><input type="checkbox">React.js</label>
+                <label><input type="checkbox">Node.js</label>
+                <label><input type="checkbox">Machine Learning</label>
+            </div>
+
+            <hr>
+
+            <label class="credentials">Choose Your Hackathon Track</label>
+
+            <div class="events">
+                <label><input type="radio" name="track" required>Artificial Intelligence</label>
+                <label><input type="radio" name="track">Web Development</label>
+                <label><input type="radio" name="track">Cyber Security</label>
+                <label><input type="radio" name="track">Internet of Things</label>
+                <label><input type="radio" name="track">Blockchain</label>
+            </div>
+
+            <hr>
+
+            <label class="credentials">Programming Experience</label>
+
+            <select required>
+                <option selected disabled>Select Experience</option>
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+            </select>
+
+            <label class="credentials">GitHub Profile</label>
+            <input class="forms" type="url" placeholder="https://github.com/username">
+
+            <label class="credentials">LinkedIn Profile</label>
+            <input class="forms" type="url" placeholder="https://linkedin.com/in/username">
+
+            <label class="credentials">Why do you want to participate?</label>
+
+            <textarea placeholder="Write a short introduction about yourself and why you are interested in participating..." required></textarea>
+
+            <button class="btn-submit" type="submit">
+                🚀 Register for TechNova 2026
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
